@@ -1,9 +1,7 @@
 # Afya Bora Clinic Patient Register
-
 An Android application built with Java and Firebase Cloud Firestore for **Afya Bora Health Centre** to replace manual paper-based patient registers with a centralized, real-time digital register accessible across reception and ward devices.
 
 ## Project Overview
-
 Paper registers at Afya Bora Health Centre often lead to lost records and a lack of real-time visibility between reception staff and hospital wards. This prototype provides a clean, single-screen Android application backed by **Cloud Firestore** so that patient registrations, ward assignments, and admission statuses stay synchronized across every connected device in real time.
 
 ## Features
@@ -22,11 +20,12 @@ Paper registers at Afya Bora Health Centre often lead to lost records and a lack
 * **Offline Support & Security Rules:** Leverages Firestore's built-in offline cache for uninterrupted data entry during network drops and enforces server-side Firestore Security Rules validating non-empty names and valid age bounds (`0–120`).
 
 ## Tech Stack
-
 * **Language:** Java
 
 * **UI Components:** AndroidX (`NestedScrollView`, `RecyclerView`, `CardView`, `SwitchCompat`, `Spinner`, `RadioGroup`, `AlertDialog`)
+  
 * **Backend / Database:** Firebase Cloud Firestore
+
 * **Minimum SDK:** API 26 (Android 8.0)
 
 ## Firestore Data Model (`patients` collection)
@@ -44,7 +43,6 @@ Each document uses the validated `patientId` (e.g., `P0001`) as its Document ID:
 | `admitted` | `Boolean` | Current admission status | `true` if admitted, `false` otherwise |
 
 ## Setup & Installation
-
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/<your-username>/ClinicPatientRegister.git
@@ -52,11 +50,14 @@ Each document uses the validated `patientId` (e.g., `P0001`) as its Document ID:
 2. **Open in Android Studio:**
    Open the `ClinicPatientRegister` folder in Android Studio and allow Gradle to sync dependencies.
 3. **Connect Firebase:**
-   * Create a Firebase project in the [Firebase Console](https://console.firebase.google.com/).
+ * Create a Firebase project in the [Firebase Console](https://console.firebase.google.com/).
+     
    * Register an Android app with package name `com.example.clinicpatientregister`.
+
    * Download `google-services.json` and place it inside the `app/` directory.
+
    * Enable **Cloud Firestore** and configure the security rules for the `patients` collection.
-4. **Run the App:**
+5. **Run the App:**
    Build and run the project on an Android emulator or physical device (API 26+).
 
 ## Disclaimer
